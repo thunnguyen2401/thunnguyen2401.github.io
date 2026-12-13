@@ -1,0 +1,3 @@
+This application is operated strictly for personal use by the account owner.
+Data Collected: The application only accesses OAuth tokens and basic TikTok account metadata required to upload videos to the owner's TikTok account via the official TikTok Content Posting API.
+Data Storage and Sharing: All tokens and video files are stored locally on the owner's private computer. No personal data is collected from third parties, sold, or shared with external services.
